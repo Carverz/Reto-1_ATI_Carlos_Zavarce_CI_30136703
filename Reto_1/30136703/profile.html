@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Carlos Zavarce</title>
+
+    <link rel="icon" sizes="32x32"
+    href="../icon/cropped-logonuevo-32x32.png">
+
+    <link rel="icon" sizes="192x192"
+    href="../icon/cropped-logonuevo-192x192.png">
+
+
+    <style>
+
+    @import url("../css/_theme.css");
+
+    .profile_container{
+        display: flex;
+        align-items: stretch; 
+        gap: 25px;
+        box-shadow: 4px 6px 8px 0px gray;
+        width: 85%;
+        max-width: 1200px;
+        margin: 40px auto;
+        background-color: var(--white);
+    }
+
+    .profile_image{
+        border-right: 10px solid var(--main-color);
+        background-color: var(--main-color);
+        
+
+    }
+
+    .profile_info{
+        padding: 20px;
+    }
+
+    .profile_image img{
+        border-radius: 0px 0px 50px 0px;
+        background-color: var(--main-color);
+        display: block;
+        height: 100%;
+        width: 100%;
+        flex-basis: 35%;
+        flex-grow: 1;
+        object-fit: cover ;
+
+    }
+
+
+    h1 {
+        color: var(--main-color);
+        font-size: 28px;
+    }
+
+
+
+    p {
+        font-size: 16px;
+        column-gap: 15px;
+
+    }
+
+    .likes {
+        margin: 10px 0;
+        display: grid;
+        grid-template-columns: 4fr 6fr;
+
+    }
+
+    .p1 {
+        margin: 10px 0;
+    }
+
+    .description {
+        font-family: var(--condensed-font);
+        font-style: italic;
+        font-size: 14px;
+
+    }
+
+    a{
+        color: var(--main-color);
+        font-size: 16px;
+    }
+
+    a:active {
+    color: var(--accent-color);
+    }
+
+    body{
+        background-color: var(--grey-50);
+        font-family: var(--primary-font);
+    }
+
+
+
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+    </header>
+
+
+
+<section>
+    <div class="profile_container">
+
+        <div class="profile_image">
+            <img src="30136703.jpeg" alt="Carlos Zavarce" >
+        </div>
+
+        <div class="profile_info">
+
+            <h1>Carlos Zavarce</h1>
+
+            <p class="description">
+                Soy estudiante de 7to semestre en la Escuela de Computación de la Facultad de Ciencias de la UCV. A su vez, actualmente soy
+                preparador de la catedra de Organización y Estructura del Computador 2. Adicionalmente soy estudiante del idioma japones en la 
+                Federacion Nikkei Japonesa de Venezuela, siendo este el tercer idioma que estudio ya que el segundo idioma que domino es el ingles.
+
+                Me gustan los videojuegos, el anime, el manga, escuchar musica y todo lo referente a tecnologia y astronomia.
+
+
+            </p>
+
+            <p class = "likes">
+                <span>  Color favorito es: </span> 
+                <span> Negro </span>
+
+                <span> Mi novela ligera favorita es: </span>  
+                <span> Eighty Six </span>
+
+                <span>Mi género musical favorito es:</span> 
+                <span> J-POP y J-Rock.</span>
+
+                <span>Mi videojuego favorito es: </span>
+                <span> Valorant </span>
+
+                <strong><span>Lenguajes de programación aprendidos: </span> </strong>
+                <strong> <span>C++, C, Java, JavaScript, Python, Prolog y Haskell.</span></strong>
+            </p>
+
+
+            <p1>Si necesitan comunicarse conmigo me pueden escribir a:</p1>
+
+            <a href="mailto:cezavarcev16@gmail.com" >
+                cezavarcev16@gmail.com
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+    <footer>
+    </footer>
+
+</body>
+
+</html>
