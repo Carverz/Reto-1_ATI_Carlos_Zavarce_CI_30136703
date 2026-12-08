@@ -13,100 +13,24 @@
     <link rel="icon" sizes="192x192"
     href="../icon/cropped-logonuevo-192x192.png">
 
-
-    <style>
-
-    @import url("../css/_theme.css");
-
-    .profile_container{
-        display: flex;
-        align-items: stretch; 
-        gap: 25px;
-        box-shadow: 4px 6px 8px 0px gray;
-        width: 85%;
-        max-width: 1200px;
-        margin: 40px auto;
-        background-color: var(--white);
-    }
-
-    .profile_image{
-        border-right: 10px solid var(--main-color);
-        background-color: var(--main-color);
-        
-
-    }
-
-    .profile_info{
-        padding: 20px;
-    }
-
-    .profile_image img{
-        border-radius: 0px 0px 50px 0px;
-        background-color: var(--main-color);
-        display: block;
-        height: 100%;
-        width: 100%;
-        flex-basis: 35%;
-        flex-grow: 1;
-        object-fit: cover ;
-
-    }
-
-
-    h1 {
-        color: var(--main-color);
-        font-size: 28px;
-    }
+    <link rel="stylesheet" href="../css/style.css">
 
 
 
-    p {
-        font-size: 16px;
-        column-gap: 15px;
-
-    }
-
-    .likes {
-        margin: 10px 0;
-        display: grid;
-        grid-template-columns: 4fr 6fr;
-
-    }
-
-    .p1 {
-        margin: 10px 0;
-    }
-
-    .description {
-        font-family: var(--condensed-font);
-        font-style: italic;
-        font-size: 14px;
-
-    }
-
-    a{
-        color: var(--main-color);
-        font-size: 16px;
-    }
-
-    a:active {
-    color: var(--accent-color);
-    }
-
-    body{
-        background-color: var(--grey-50);
-        font-family: var(--primary-font);
-    }
-
-
-
-
-    </style>
 </head>
 
-<body>
+<body class="profile_page">
 
     <header>
+        <nav>
+            <a href="index.html">ATI<span>[UCV]</span>Log</a>
+            <form action="">
+                <input type="search" name="busqueda" placeholder="Buscar...">
+                <button type="submit">Buscar</button>
+            </form>
+            <img src="../icon/userIcon.svg" alt="Icono de usuario">
+
+        </nav>
     </header>
 
 
@@ -164,6 +88,9 @@
 
 
     <footer>
+        <p>
+            Copyright © 2026 Escuela de computación - ATI. Todos los derechos reservados
+        </p>
     </footer>
 
 </body>
