@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="icon" sizes="32x32"
+    href="icon/cropped-logonuevo-32x32.png">
+
+    <link rel="icon" sizes="192x192"
+    href="icon/cropped-logonuevo-192x192.png">
+    <title>ATI[UCV]Log 2026-2</title>
+
+    <style> 
+        @import url("css/_theme.css");
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+        }
+
+        nav a{
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 40px;
+            color: var(--white);
+
+        }
+          
+        nav a span{
+            font-size: 20px;
+            font-family: var( --flex-font);
+            font-weight:normal;
+        }
+
+        nav img{
+            height: 40px;
+            width: 40px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            border: none;
+            padding: 5px;
+        }
+
+        header{
+            border-bottom: 1px solid var( --accent-color);
+            background-color: var(--main-color);
+        }
+
+        body {
+            margin: 0;
+            font-family: var( --primary-font);
+            background-color: var(--grey-50);
+        }
+
+        nav form {
+                display: flex;
+                gap: 0;
+                width: 40%;
+        }
+
+        nav input{
+            padding: 8px;
+            border-radius: 12.5px 0px 0px 12.5px;
+            border: none;
+            flex: 1;
+            min-width: 0;
+        
+        }
+
+        nav button{
+            padding: 8px;
+            border-radius: 0px 12.5px 12.5px 0px;
+            background-color: var(--accent-color);
+            color: var(--white);
+            border: none;
+            cursor: pointer;
+            width: 20%;
+        }
+
+        .student_container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 40px;
+            row-gap: 25px;
+
+        }
+
+        .student_profile {
+           background-color: var(--white) ;
+           border-radius: 10px;
+           overflow: hidden;
+           box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.2);
+           text-align: center;
+           border-bottom: 10px solid var( --main-color);
+        }
+
+        .student_profile p{
+            font-size: 16px;
+            font-weight: normal;
+            color: var(--black);
+            padding: 10px;
+            margin: 0;
+            text-align: left;
+        }
+
+
+        .student_profile img {
+            width: 100%;
+            aspect-ratio: 1.15 / 1;
+            object-fit:cover;
+            display: block;
+        }
+
+        section{
+            padding: 20px;
+            max-width: min(1200px, 100vh);
+            margin: 0 auto;
+        }
+
+        footer{
+            border-top: 1px solid var(--grey-200);
+            text-align: center;
+            color: var( --grey-400);
+            font-size: 14px;
+            padding: 20px;
+
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        section h1 {
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+    </style>
+
+</head>
+<body>
+     <header>
+        <nav>
+            <a href="index.html">ATI<span>[UCV]</span>Log</a>
+            <form action="">
+                <input type="search" name="busqueda" placeholder="Buscar...">
+                <button type="submit">Buscar</button>
+            </form>
+            <img src="icon/userIcon.svg" alt="Icono de usuario">
+
+        </nav>
+    </header>
+
+    <section>
+        <h1>Semestre 2026-2 </h1>
+        <div class="student_container">
+    
+            <div class="student_profile">
+                <img src="30136703/30136703.jpeg" alt="Carlos Zavarce" >
+                <p>Carlos Zavarce</p>
+            </div>
+
+            <div class="student_profile">
+                <img src="Dummies/Dummy1.png" alt="Helena Torres" >
+                <p>Helena Torres</p>
+            </div>
+
+            <div class="student_profile">
+                <img src="Dummies/Dummy2.png" alt="Carlos Blanco" >
+                <p>Carlos Blanco</p>
+            </div>
+
+            <div class="student_profile">
+                <img src="Dummies/Dummy3.png" alt="Juan Gutierrez" >
+                <p>Juan Gutierrez</p>
+            </div>
+
+            <div class="student_profile">
+                <img src="Dummies/Dummy4.png" alt="Isabel Contreras" >
+                <p>Isabel Contreras</p>
+            </div>
+
+            <div class="student_profile">
+                <img src="Dummies/Dummy5.png" alt="Gabriel Vargas" >
+                <p>Gabriel Vargas</p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer> 
+        <p>
+            Copyright © 2026 Escuela de computación - ATI. Todos los derechos reservados
+        </p>
+    </footer>
+    
+</body>
+</html>
