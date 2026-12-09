@@ -1,0 +1,14 @@
+const profile = {	
+	"name":"Carlos Zavarce",
+	"description":"Soy estudiante de 7to semestre en la Escuela de Computación de la Facultad de Ciencias de la UCV. A su vez, actualmente soy preparador de la catedra de Organización y Estructura del Computador 2. Adicionalmente soy estudiante del idioma japones en la Federacion Nikkei Japonesa de Venezuela, siendo este el tercer idioma que estudio ya que el segundo idioma que domino es el ingles. Me gustan los videojuegos, el anime, el manga, escuchar musica y todo lo referente a tecnologia y astronomia.",
+	"color": "Negro",
+	"book": ["Eighty Six"],
+	"music": ["J-POP", "J-Rock"],
+	"video_game": ["Valorant"],
+	"language":["c++", "c", "java", "javascript", "python", "prolog", "haskell"],
+	"email":"cezavarcev16@gmail.com",
+	"ci":"30136703",
+	"gender": "masculino",
+	"birth_date":"31/10/2003",
+	"image_ext": ".jpeg"
+}
