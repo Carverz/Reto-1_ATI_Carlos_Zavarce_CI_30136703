@@ -4,6 +4,7 @@ function init() {
 
     const logo = document.querySelector("nav a");
     logo.innerHTML = config.site[0] + "<span>" + config.site[1] + "</span>" + config.site[2];
+    logo.href = "index.html?lang=" + lang;
 
     const searchButton = document.querySelector("nav form button");
     searchButton.textContent = config.search;
@@ -82,12 +83,16 @@ function showProfile() {
 
 
     const emailText = document.querySelector(".profile_info p1");
-    emailText.textContent = config.email.replace("[email]", "").trim();
-
-
     const emailLink = document.querySelector(".profile_info a");
+
+    const emailParts = config.email.split("[email]");
+
     emailLink.textContent = profile.email;
     emailLink.href = "mailto:" + profile.email;
+
+    emailText.textContent = emailParts[0];
+    emailText.appendChild(emailLink);
+    emailText.append(emailParts[1]);
 }
 
 function selectLabel(labels, values) {
@@ -101,4 +106,4 @@ function selectLabel(labels, values) {
 }
 
 
-init();
+loadConfig(init);

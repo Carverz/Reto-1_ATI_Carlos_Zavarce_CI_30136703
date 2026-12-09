@@ -1,9 +1,10 @@
 function init() {
 
-    document.title = config.site.join("") + " " + config.semester.replace("Semestre ", "");
+    document.title = config.site.join("") + " " + config.semester.split(" ").pop();
 
     const logo = document.querySelector("nav a");
     logo.innerHTML = config.site[0] + "<span>" + config.site[1] + "</span>" + config.site[2];
+    logo.href = "index.html?lang=" + lang;
 
 
     const heading = document.querySelector("h1");
@@ -36,7 +37,7 @@ function loadProfiles() {
 
         const card = document.createElement("a");
         card.className = "student_profile";
-        card.href = "profile.html?ci=" + student.ci;
+        card.href = "profile.html?ci=" + student.ci + "&lang=" + lang;
 
         const picture = document.createElement("picture");
 
@@ -62,12 +63,12 @@ function loadProfiles() {
 
 
         card.addEventListener("click", function(event) {
-            event.preventDefault();
-            window.location.href = "profile.html?ci=" + student.ci;
+        event.preventDefault();
+        window.location.href = card.href;
         });
 
         container.appendChild(card);
     }
 }
 
-init();
+loadConfig(init);
