@@ -4,6 +4,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Carlos Zavarce</title>
 
@@ -30,6 +31,12 @@
             </form>
             <img src="../icon/userIcon.svg" alt="Icono de usuario">
 
+            <button class="menu_hamburger" type="button" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
         </nav>
     </header>
 
@@ -39,7 +46,10 @@
     <div class="profile_container">
 
         <div class="profile_image">
-            <img src="30136703.jpeg" alt="Carlos Zavarce" >
+            <picture>
+                <source media="(min-width: 769px)" srcset="30136703Big.jpeg">
+                <img src="30136703Small.jpeg" alt="Carlos Zavarce" >
+            </picture>
         </div>
 
         <div class="profile_info">
