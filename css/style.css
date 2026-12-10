@@ -1,4 +1,4 @@
-        @import url("_theme.css");
+              @import url("_theme.css");
 
         /*Estilos compartidos*/
 
@@ -27,7 +27,7 @@
             font-weight:normal;
         }
 
-        nav img{
+        nav > img{
             height: 40px;
             width: 40px;
             background-color: var(--accent-color);
@@ -241,11 +241,10 @@
 
         }
 
-        .menu_hamburger span{
+        .menu_hamburger img{
             width: 30px;
-            height: 3px;
-            background-color: var(--white);
-            border-radius: 1px;
+            height: 30px;
+            display: block;
         }
 
         .no_results {
@@ -255,7 +254,7 @@
         }
 
         @media (min-width: 320px) and (max-width: 480px) {
-            nav form, nav img {
+            nav form, nav > img {
                 display: none;
 
             }
@@ -282,7 +281,7 @@
                 order: 2;
             }
 
-            nav.menu_open img {
+            nav.menu_open > img {
                 display: block;
                 order: 3;
                 margin: 0 auto;
@@ -331,7 +330,7 @@
 
         @media (min-width: 481px) and (max-width: 768px) {
 
-             nav form, nav img {
+             nav form, nav > img {
                 display: none;
 
             }
@@ -358,7 +357,7 @@
                 order: 2;
             }
 
-            nav.menu_open img {
+            nav.menu_open > img {
                 display: block;
                 order: 3;
                 margin: 0 auto;
