@@ -248,6 +248,12 @@
             border-radius: 1px;
         }
 
+        .no_results {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin: 20px 0;
+        }
+
         @media (min-width: 320px) and (max-width: 480px) {
             nav form, nav img {
                 display: none;
@@ -375,5 +381,7 @@
                 gap: 25px 30px;
             }
         }
+
+
 
         

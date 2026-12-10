@@ -12,6 +12,14 @@ function init() {
     const searchInput = document.querySelector("nav form input");
     searchInput.placeholder = config.search + "...";
 
+    const searchForm = document.querySelector("nav form");
+
+    searchForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+        window.location.href = "index.html?lang=" + lang + "&query=" + encodeURIComponent(searchInput.value);
+
+    });
+
     const footer = document.querySelector("footer p");
     footer.textContent = config.copyRight;
 
