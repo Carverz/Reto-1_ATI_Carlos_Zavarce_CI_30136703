@@ -1,4 +1,4 @@
-        @import url("_theme.css");
+     @import url("_theme.css");
 
         /*Estilos compartidos*/
 
@@ -20,14 +20,14 @@
             color: var(--white);
 
         }
-          
+
         nav a span{
             font-size: 1.25rem;
             font-family: var( --flex-font);
             font-weight:normal;
         }
 
-        nav img{
+        nav > img{
             height: 40px;
             width: 40px;
             background-color: var(--accent-color);
@@ -63,7 +63,7 @@
             flex: 1;
             min-width: 0;
             font-size: 0.875rem;
-        
+
         }
 
         nav form button{
@@ -125,7 +125,7 @@
         .student_profile:hover {
             border-bottom-color: var(--accent-color);
             transform: scale(1.1) rotate(5deg);
-            
+
         }
 
 
@@ -167,7 +167,7 @@
             background-color: var(--main-color);
             flex: 3;
             min-width: 0;
-        
+
 
         }
 
@@ -241,15 +241,14 @@
 
         }
 
-        .menu_hamburger span{
+        .menu_hamburger img{
             width: 30px;
-            height: 3px;
-            background-color: var(--white);
-            border-radius: 1px;
+            height: 30px;
+            display: block;
         }
 
         @media (min-width: 320px) and (max-width: 480px) {
-            nav form, nav img {
+            nav form, nav > img {
                 display: none;
 
             }
@@ -291,12 +290,12 @@
                 padding: 15px;
             }
 
-            
+
         }
 
         @media (min-width: 481px) and (max-width: 768px) {
 
-             nav form, nav img {
+             nav form, nav > img {
                 display: none;
 
             }
@@ -360,7 +359,7 @@
         }
 
         @media (min-width: 1025px) and (max-width: 1200px) {
-            
+
             .profile_container{
                 width: 95%;
                 margin: 30px auto;
@@ -375,5 +374,3 @@
                 gap: 25px 30px;
             }
         }
-
-        
